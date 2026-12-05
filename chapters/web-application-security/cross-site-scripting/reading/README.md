@@ -143,7 +143,7 @@ A DOM Based XSS attack against this page can be accomplished by sending the foll
 
 ### Blind XSS
 
-Blind XSS is a form of persistent (or stored) XSS where the malicious payload executes in a different environment from where it was injected, meaning its effectiveness cannot be determined immediately. The payload in this case will be triggered(executed) in the instance of another user, let's say an admin for our example, the moment the website gets on loaded on their end.
+Blind XSS is a form of persistent (or stored) XSS where the malicious payload executes in a different environment from where it was injected, meaning its effectiveness cannot be determined immediately. The payload in this case will be triggered (executed) in the instance of another user, let's say an admin for our example, the moment the website gets on loaded on their end.
 
 ![BLIND XSS First Scenario Steps](../media/blind-xss-inline.png)
 ![BLIND XSS Second Scenario Steps](../media/blind-xss-external.png)
@@ -151,16 +151,14 @@ Blind XSS is a form of persistent (or stored) XSS where the malicious payload ex
 
 ### Example
 
-Let's say we have a web application with a customer support ticket feature where our customers would be able to send us suggestions or complaints about the service we are offering. This feature would be represented by a form with two fileds(sections) where input can be inserted, one meant for the name of the customer and the other for the complaint/suggestion itself.
+Let's say we have a web application with a customer support ticket feature where our customers would be able to send us suggestions or complaints about the service we are offering. This feature would be represented by a form with two fields (sections) where input can be inserted, one meant for the name of the customer and the other for the complaint/suggestion itself.
 If the input doesn't get properly sanitized then you would be able to insert scripts inside the forms which would get executed on somebody else's computer the moment they open-up a page which loads the so called input.
 
 Let's say the default ticket would look something like this:
 
----
+### Name: Nancy
+### Content: Had a great time there!
 
-Name: Nancy
-Content: Had a great time there!
-------
 
 If we would insert the following line in one of the input fileds:
 
